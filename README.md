@@ -4,7 +4,7 @@ emoji: 🐢
 colorFrom: red
 colorTo: blue
 sdk: gradio
-sdk_version: 6.6.0
+sdk_version: 5.13.0
 app_file: app.py
 pinned: false
 short_description: lab4 experiment
