@@ -11,3 +11,4 @@ short_description: lab4 experiment
 ---
 
 Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+Check out the Live Demo : https://huggingface.co/spaces/furkantosun0716/advanced_web
